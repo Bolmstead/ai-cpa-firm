@@ -99,7 +99,7 @@ function LandingPage({ authMode, setAuthMode, onAuthed, showToast }) {
       <header className="landing-nav">
         <div className="brand">
           <ShieldCheck size={22} />
-          <span>LedgerWise Tax</span>
+          <span>AI CPA Firm</span>
         </div>
         <button className="button ghost light" onClick={() => setAuthMode('login')}>
           <UserRound size={18} />
@@ -111,7 +111,7 @@ function LandingPage({ authMode, setAuthMode, onAuthed, showToast }) {
         <div className="hero-shell">
           <div className="hero-content">
             <p className="eyebrow">Private tax intake portal</p>
-            <h1>LedgerWise Tax</h1>
+            <h1>AI CPA Firm</h1>
             <p className="hero-copy">
               Upload tax documents, complete your intake, and keep your CPA review workflow in one secure account.
             </p>
@@ -325,7 +325,7 @@ function PortalShell({ user, activeView, setActiveView, onLogout, children }) {
       <aside className="sidebar">
         <div className="brand dark">
           <ShieldCheck size={22} />
-          <span>LedgerWise Tax</span>
+          <span>AI CPA Firm</span>
         </div>
         <nav>
           {nav.map((item) => {
